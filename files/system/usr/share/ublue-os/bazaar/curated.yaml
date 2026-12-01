@@ -200,7 +200,7 @@ rows:
         en: Media
       subtitle:
         string:
-          en: Sometimes you don't want to experience your *legally aquired* movie in a web browser.
+          en: Sometimes you don't want to experience your *legally acquired* movie in a web browser.
       appids:
         list:
           - org.videolan.VLC
