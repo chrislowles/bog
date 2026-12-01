@@ -5,9 +5,9 @@ A personal, *slightly* opinionated [Fedora Atomic](https://fedoraproject.org/ato
 A [wiki](https://github.com/chrislowles/bog/wiki) is available for certain aspects of running the distro.
 
 ## What's included
-- Near-vanilla **GNOME** desktop with GDM
+- Near-vanilla **GNOME** desktop with GDM (desktop and login choice pending)
 - **Bazaar** as the primary app store
-- **flatpak** via [**Flathub**](https://flathub.org/): The primary space for applications installed using the distro-agnostic flatpak format
+- **flatpak** via [**Flathub**](https://flathub.org/), [**Flatpark**](https://flatpark.org/) and `bog-flatpak`
 - [**Distrobox**](https://distrobox.it/) for containerised access to traditional Linux environments
 - [**Steam**](https://store.steampowered.com/) as part of the base/system level for ease-of-use when gaming
 
