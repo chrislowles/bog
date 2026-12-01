@@ -215,6 +215,20 @@ modules:
           url: https://chrislowles.github.io/bog-flatpak/bog.flatpakrepo
           name: bog-flatpak
           title: bog-flatpak
+      - notify: false
+        scope: system
+        repo:
+          url: https://dl.flatpark.org/flatpark.flatpakrepo
+          name: flatpark
+          title: flatpark
+      - notify: false
+        scope: user
+        repo:
+          url: https://dl.flatpark.org/flatpark.flatpakrepo
+          name: flatpark
+          title: flatpark
+          install:
+          - com.pocoguy.Muse
 
   - type: gnome-extensions
     install:
