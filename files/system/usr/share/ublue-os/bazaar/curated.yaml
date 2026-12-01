@@ -234,6 +234,33 @@ rows:
 
   - section:
       title:
+        en: ArtCraft Suite
+      subtitle:
+        string:
+          en: "It's all vibecoded but it looks like the Adobe Creative Suite so that's all that should matter right?"
+      enable-bulk-install: true
+      appids:
+        list:
+          - ai.storyteller.photocraft
+          - ai.storyteller.vectorcraft
+          - ai.storyteller.lightcraft
+          - ai.storyteller.designcraft
+          - ai.storyteller.figcraft
+          - ai.storyteller.texturecraft
+          - ai.storyteller.materialcraft
+          - ai.storyteller.anicraft
+          - ai.storyteller.filmcraft
+          - ai.storyteller.effectcraft
+          - ai.storyteller.soundcraft
+          - ai.storyteller.cadcraft
+          - ai.storyteller.wordcraft
+          - ai.storyteller.gridcraft
+          - ai.storyteller.deckcraft
+          - ai.storyteller.pdfcraft
+          - ai.storyteller.craft-anything
+
+  - section:
+      title:
         en: Miscellaneous
       subtitle:
         string:
