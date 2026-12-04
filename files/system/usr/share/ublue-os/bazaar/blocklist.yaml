@@ -3,6 +3,9 @@ blocklists:
   - block:
     # flatpak releases of system-installed programs
     - io.github.kolunmi.Bazaar
+    - com.github.tchx84.Flatseal
+    - io.github.flattool.Warehouse
+    - io.github.flattool.Ignition
     - ca.desrt.dconf-editor
     - org.gnome.baobab
     - org.gnome.Logs
@@ -10,23 +13,31 @@ blocklists:
     - org.gnome.TextEditor
     - io.github.zyedidia.micro
     - com.valvesoftware.Steam
-    - com.github.Matoking.protontricks
-    - org.gnome.gedit
-    - org.gnome.Totem
-    - org.gnome.eog
-    - com.visualstudio.code
-    - org.gnome.Extensions
-    - dev.edfloreshz.CosmicTweaks
-    - io.github.pantheon_tweaks.pantheon-tweaks
-    - org.freedesktop.Platform.VulkanLayer.gamescope
-    - org.freedesktop.Platform.VulkanLayer.MangoHud
     - org.gnome.Firmware
     - org.gnome.dspy
     - org.gnome.NetworkDisplays
     - org.gnome.SimpleScan
+    - org.freedesktop.Platform.VulkanLayer.gamescope
+    - org.freedesktop.Platform.VulkanLayer.MangoHud
+
+    # Deprecated apps
+    - org.gnome.gedit
+    - org.gnome.Totem
+    - org.gnome.eog
+
+    # flatpaks known to be kneecapped
+    - com.visualstudio.code
+    - org.gnome.Extensions
+
+    # tweak apps for desktops we aren't using
+    - dev.edfloreshz.CosmicTweaks
+    - io.github.pantheon_tweaks.pantheon-tweaks
 
     # Some certain KDE apps that wouldn't make sense here
     - org.kde.kwalletmanager5
     - org.kde.kwalletmanager
     - org.kde.krdc
     - org.kde.filelight
+
+    # I just don't want these ones to appear
+    - com.github.Matoking.protontricks
