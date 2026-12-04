@@ -69,6 +69,7 @@ modules:
           packages:
             - warehouse
             - flattool-ignition
+            - extension-manager
 
         # GNOME Core (Minimal)
         - gnome-shell                       # Desktop Interface
@@ -209,7 +210,6 @@ modules:
         install:
         - org.gnome.Epiphany
         - com.ranfdev.DistroShelf
-        - com.mattjakeman.ExtensionManager
         - com.vysp3r.ProtonPlus
       - notify: false
         scope: system
