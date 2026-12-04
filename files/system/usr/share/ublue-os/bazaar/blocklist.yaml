@@ -3,6 +3,7 @@ blocklists:
   - block:
     # flatpak releases of system-installed programs
     - io.github.kolunmi.Bazaar
+    - com.mattjakeman.ExtensionManager
     - com.github.tchx84.Flatseal
     - io.github.flattool.Warehouse
     - io.github.flattool.Ignition
