@@ -12,8 +12,12 @@ modules:
 
   - type: script
     scripts:
-      - os-release.sh # Dynamically passing ostree version of the base image into the PRETTY_NAME
-      - millennium.sh # Oneshotting a pre-installation of Millennium for Steam
+      # Dynamically passing ostree version of the base image into the PRETTY_NAME
+      - os-release.sh
+      # Installing bottles-deflatpak
+      - bottles-deflatpak.sh
+      # Oneshotting a pre-installation of Millennium for Steam
+      - millennium.sh
 
   - type: files
     files:
@@ -36,6 +40,7 @@ modules:
       cleanup: true
       copr:
         - ublue-os/packages
+        - infiniti151/flatpak-apps
         #- hhd-dev/hhd
       files:
         - https://cli.github.com/packages/rpm/gh-cli.repo
@@ -58,6 +63,12 @@ modules:
         - repo: gh-cli
           packages:
             - gh
+
+        # flatpak-apps COPR repacks
+        - repo: flatpak-apps
+          packages:
+            - warehouse
+            - flattool-ignition
 
         # GNOME Core (Minimal)
         - gnome-shell                       # Desktop Interface
@@ -118,6 +129,7 @@ modules:
 
         # System Management
         - flatpak                           # Distro-agnostic app format
+        - flatseal                          # Flatpak app permission management
         - distrobox                         # Container-based system management
         - host-spawn                        # distrobox-host-exec dep
         - steam                             # Primary gaming platform
@@ -189,20 +201,16 @@ modules:
   - type: default-flatpaks
     configurations:
       # Presumed Flathub system-scope app installs (btw cli-oriented packages/runtimes don't work in this module)
+      #- notify: false
+      #  scope: system
+      # Presumed Flathub per-user-scope app installs
       - notify: false
-        scope: system
+        scope: user
         install:
-        - io.github.flattool.Warehouse
-        - com.github.tchx84.Flatseal
+        - org.gnome.Epiphany
         - com.ranfdev.DistroShelf
-        - io.github.flattool.Ignition
         - com.mattjakeman.ExtensionManager
         - com.vysp3r.ProtonPlus
-      # Presumed Flathub per user-scope app installs
-      - notify: false
-        scope: user
-        install:
-        - com.usebottles.bottles
       - notify: false
         scope: system
         repo:
@@ -227,8 +235,6 @@ modules:
           url: https://dl.flatpark.org/flatpark.flatpakrepo
           name: flatpark
           title: flatpark
-          install:
-          - com.pocoguy.Muse
 
   - type: gnome-extensions
     install:
