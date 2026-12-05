@@ -72,10 +72,11 @@ modules:
       copr:
         - ublue-os/packages
         - infiniti151/flatpak-apps
-        #- hhd-dev/hhd
+        - hazel-bunny/ports
+        - hhd-dev/hhd
       files:
         - https://cli.github.com/packages/rpm/gh-cli.repo
-        #- https://github.com/terrapkg/subatomic-repos/raw/main/terra.repo
+        - https://github.com/terrapkg/subatomic-repos/raw/main/terra.repo
       keys:
         - https://cli.github.com/packages/githubcli-archive-keyring.asc
     install:
@@ -85,22 +86,33 @@ modules:
       packages:
 
         # Fyra Labs Terra Repo
-        #- repo: terra
-        #  packages:
-        #    - terra-release
-        #    - terra-gpg-keys
+        - repo: terra
+          packages:
+            - terra-release
+            - terra-gpg-keys
 
+        # ublue-os/packages
+        - repo: packages
+          packages:
+            - bazaar                        # App Store
+        # flatpak COPR repacks
+        - repo: flatpak-apps
+          packages:
+            - flattool-ignition             # Startup app window
+            - extension-manager             # Better GNOME extension manager
+        - repo: ports
+          packages:
+            - warehouse                     # Extensive flatpak app manager
         # Official Github CLI
         - repo: gh-cli
           packages:
             - gh
-
-        # flatpak-apps COPR repacks
-        - repo: flatpak-apps
+        # Handheld Daemon (hhd-dev/hhd COPR repo)
+        - repo: hhd-dev/hhd
           packages:
-            - warehouse
-            - flattool-ignition
-            - extension-manager
+            - hhd
+            - adjustor
+            - hhd-ui
 
         # GNOME Core (Minimal)
         - gnome-shell                       # Desktop Interface
@@ -132,9 +144,6 @@ modules:
         - gnome-network-displays            # Screencasting support
         - simple-scan                       # Printer support
 
-        # App Store (ublue-os/packages)
-        - bazaar
-
         # Filesystem Bits
         - gvfs                              # Virtual Filesystem (Trash/Mounts)
         - gvfs-client                       # Client modules of backends for the gio framework in GLib
@@ -153,11 +162,6 @@ modules:
         - adwaita-sans-fonts
         - adwaita-mono-fonts
         - gnome-backgrounds
-
-        # Handheld Daemon (hhd-dev/hhd COPR repo)
-        #- hhd
-        #- adjustor
-        #- hhd-ui
 
         # System Management
         - flatpak                           # Distro-agnostic app format
@@ -230,12 +234,10 @@ modules:
       enabled:
         - podman-auto-update.timer
 
+  # btw cli-oriented packages/runtimes don't work in this module
   - type: default-flatpaks
     configurations:
-      # Presumed Flathub system-scope app installs (btw cli-oriented packages/runtimes don't work in this module)
-      #- notify: false
-      #  scope: system
-      # Presumed Flathub per-user-scope app installs
+      # Presumed Flathub user-scope app installs
       - notify: false
         scope: user
         install:
