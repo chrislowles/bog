@@ -192,6 +192,7 @@ modules:
         - rclone                            # Cloud storage management
         - fastfetch                         # System information readout (neofetch-like)
         - netcat                            # Read and write data across connections using TCP or UDP
+        - md4c
 
         # Networking
         - NetworkManager-wifi               # Primary tooling for WiFi support
