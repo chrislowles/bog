@@ -91,24 +91,28 @@ modules:
             - terra-release
             - terra-gpg-keys
 
-        # ublue-os/packages
-        - repo: packages
-          packages:
-            - bazaar                        # App Store
-        # flatpak COPR repacks
-        - repo: flatpak-apps
-          packages:
-            - flattool-ignition             # Startup app window
-            - extension-manager             # Better GNOME extension manager
-        - repo: ports
-          packages:
-            - warehouse                     # Extensive flatpak app manager
         # Official Github CLI
         - repo: gh-cli
           packages:
             - gh
+
+        # ublue-os/packages
+        - repo: copr:copr.fedorainfracloud.org:ublue-os:packages
+          packages:
+            - bazaar                        # App Store
+
+        # flatpak COPR repacks
+        - repo: copr:copr.fedorainfracloud.org:flatpak-apps
+          packages:
+            - flattool-ignition             # Startup app window
+            - extension-manager             # Better GNOME extension manager
+
+        - repo: copr:copr.fedorainfracloud.org:ports
+          packages:
+            - warehouse                     # Extensive flatpak app manager
+
         # Handheld Daemon (hhd-dev/hhd COPR repo)
-        - repo: hhd-dev/hhd
+        - repo: copr:copr.fedorainfracloud.org:hhd-dev/hhd
           packages:
             - hhd
             - adjustor
