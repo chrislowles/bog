@@ -230,6 +230,14 @@ modules:
     install:
       - dconf-update-service
 
+  # Homebrew (brew.sh)
+  - type: brew
+    auto-update: true
+    update-interval: '1d'
+    auto-upgrade: false
+    brew-analytics: false
+    direct-pull: true
+
   - type: systemd
     system:
       enabled:
