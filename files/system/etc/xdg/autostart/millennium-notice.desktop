@@ -1,0 +1,6 @@
+[Desktop Entry]
+Type=Application
+Name=Millennium notice
+Exec=bash /usr/bin/millennium-notice
+NoDisplay=true
+X-GNOME-Autostart-Delay=5
