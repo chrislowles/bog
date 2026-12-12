@@ -6,3 +6,4 @@ A set of utilities are available in any terminal session:
 | `getmedia` | `yt-dlp` shorthand for downloading video (`-v`) or audio (`-a`) with metadata and thumbnails |
 | `power` | Shorthand for reboot, shutdown, or suspend |
 | `steam_shortcuts` | Lists or flushes Steam game `.desktop` shortcuts |
+| `appimage` | Runs an AppImage with extraction going to a dedicated, auto-pruned scratch folder |
