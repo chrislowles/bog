@@ -67,7 +67,6 @@ rows:
           en: Because Steam isn't the whole world when it comes to gaming on the PC.
       appids:
         list:
-          - com.vysp3r.ProtonPlus
           - com.github.mtkennerly.ludusavi
           - io.github.limo_app.limo
           - io.itch.itch
@@ -267,12 +266,7 @@ rows:
           en: I *actually* don't know what to put here.
       appids:
         list:
-          - io.github.flattool.Warehouse
           - it.mijorus.gearlever
-          - com.github.tchx84.Flatseal
-          - com.ranfdev.DistroShelf
-          - io.github.flattool.Ignition
-          - com.mattjakeman.ExtensionManager
           - io.github.giantpinkrobots.bootqt
           - io.github.ilya_zlobintsev.LACT
           - io.github.pwr_solaar.solaar
@@ -289,7 +283,6 @@ rows:
           - me.kozec.syncthingtk
           - org.deskflow.deskflow
           - de.leopoldluley.Clapgrep
-          - com.usebottles.bottles
           - com.yacreader.YACReader
           - com.github.qarmin.czkawka
           - org.bleachbit.BleachBit
