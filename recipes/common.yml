@@ -195,6 +195,7 @@ modules:
         # AppImages
         #- fuse                             # FUSE 3 (likely already present in base)
         #- fuse2                            # Needed by most AppImages anyway
+        #- fuse-libs                         # libfuse.so.2 for AppImages
 
         - vulkan-loader
         - vulkan-tools
