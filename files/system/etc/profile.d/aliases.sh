@@ -92,6 +92,18 @@ distroboxes() {
     distrobox assemble create --file "$manifest" --name "$preset" "$@"
 }
 
+# appimage <path-to.AppImage> [args...]
+# Runs an AppImage with extraction going to a dedicated scratch dir (pruned weekly by user-tmpfiles) instead of setting TMPDIR for the whole session.
+appimage() {
+    if [ $# -eq 0 ]; then
+        echo "Usage: appimage <path-to.AppImage> [args...]"
+        return 1
+    fi
+    local dir="${XDG_CACHE_HOME:-$HOME/.cache}/appimage-tmp"
+    mkdir -p "$dir"
+    TMPDIR="$dir" "$@"
+}
+
 # getmedia [-v | -a] <url>
 # yt-dlp shorthand command (cookies likely needed)
 getmedia() {
