@@ -1,11 +1,9 @@
-#!/usr/bin/env bash
+# appimage-compat.sh
+# Sourced by login shells (POSIX-compatible, so no shebang is needed).
+# Environment tweaks so AppImages launch reliably. GUI launches get the same
+# variables from /usr/lib/environment.d/60-appimage.conf.
 
-# Straightening out variables for AppImages so they are more reliably openable.
-
-export HOME=/var/home/$USER
-
-export TMPDIR=~/.cache/appimage-tmp
-mkdir -p "$TMPDIR"
-
-export APPIMAGE_EXTRACT_AND_RUN=1
-export ELECTRON_OZONE_PLATFORM_HINT=auto
+if [ "$(id -u)" -ge 1000 ]; then
+    export APPIMAGE_EXTRACT_AND_RUN=1
+    export ELECTRON_OZONE_PLATFORM_HINT=auto
+fi
