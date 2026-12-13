@@ -1,3 +1,5 @@
+#!/usr/bin/env bash
+
 # appimage-compat.sh
 # Sourced by login shells (POSIX-compatible, so no shebang is needed).
 # Environment tweaks so AppImages launch reliably. GUI launches get the same
