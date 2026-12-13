@@ -22,7 +22,7 @@ blocklists:
     - org.gnome.Totem
     - org.gnome.eog
 
-    # flatpaks known to be kneecapped
+    # flatpaks of apps known to be kneecapped
     - com.visualstudio.code
     - org.gnome.Extensions
 
