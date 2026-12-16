@@ -72,9 +72,10 @@ rows:
           - io.itch.itch
           - io.github.astralvixen.geforce-infinity
           - page.codeberg.JakobDev.jdMinecraftLauncher
+          - com.epicgames.launcher
+          - me.daeese.apps.ginrose
           - io.github.streetpea.Chiaki4deck
           - io.github.radiolamp.mangojuice
-          - org.vinegarhq.Sober
 
   - section:
       title:
