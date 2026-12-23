@@ -13,13 +13,6 @@ rows:
 #    light-color: "linear-gradient(135deg, #2b1f3d 0%, #778cf7 100%)" # Can also be a type of gradient
 #    # light-color: "url('file:///var/home/xander/Downloads/Conservation-Quest-at-Windsor-Great-Park-3.jpg') center / cover no-repeat" # Even an image should be possible
 
-  - section:
-      title:
-        en: Welcome to bog!
-      subtitle:
-        string:
-          en: Apps for a system that makes sense... I *hope*.
-
 #  - section:
 #      title:
 #        en: Web Browsers
@@ -45,9 +38,6 @@ rows:
   - section:
       title:
         en: Preferred & Pre-installed
-      subtitle:
-        string:
-          en: Rigorous use has determined these apps are worth your time, at least at the start.
       enable-bulk-install: true
       appids:
         list:
@@ -62,27 +52,23 @@ rows:
   - section:
       title:
         en: Gaming (minus Steam)
-      subtitle:
-        string:
-          en: Because Steam isn't the whole world when it comes to gaming on the PC.
       appids:
         list:
           - com.github.mtkennerly.ludusavi
           - io.github.limo_app.limo
           - io.itch.itch
           - io.github.astralvixen.geforce-infinity
+          - com.mojang.Minecraft
           - page.codeberg.JakobDev.jdMinecraftLauncher
           - com.epicgames.launcher
           - me.daeese.apps.ginrose
           - io.github.streetpea.Chiaki4deck
           - io.github.radiolamp.mangojuice
+          - io.github.Faugus.faugus-launcher
 
   - section:
       title:
         en: Open-Source Games
-      subtitle:
-        string:
-          en: What it says on the tin.
       overflow-count: 12
       appids:
         list:
@@ -122,9 +108,6 @@ rows:
   - section:
       title:
         en: Emulation
-      subtitle:
-        string:
-          en: Emulate most of the things!
       overflow-count: 9
       appids:
         list:
@@ -151,23 +134,25 @@ rows:
   - section:
       title:
         en: Productivity
-      subtitle:
-        string:
-          en: The bills aren't gonna pay themselves.
       appids:
         list:
           - org.onlyoffice.desktopeditors
           - org.kde.krita
+          - org.gimp.GIMP
+          - org.godotengine.Godot
           - com.obsproject.Studio
           - org.audacityteam.Audacity
           - com.parsecgaming.parsec
           - org.blender.Blender
           - org.inkscape.Inkscape
+          - org.gnome.Boxes
+          - com.orcaslicer.OrcaSlicer
           - org.ardour.Ardour
           - com.sublimehq.SublimeText
-          - io.github.pol_rivero.github-desktop-plus
+          - org.desktop_plus.desktop-plus
           - org.kde.kdenlive
           - dev.zed.Zed
+          - org.darktable.Darktable
           - io.gitlab.ilshat_apps.manuscript
           - org.freecad.FreeCAD
           - md.obsidian.Obsidian
@@ -176,15 +161,13 @@ rows:
   - section:
       title:
         en: Messaging & Social
-      subtitle:
-        string:
-          en: I don't know what to put here.
       appids:
         list:
           - com.discordapp.Discord
           - com.github.IsmaelMartinez.teams_for_linux
           - org.signal.Signal
           - in.cinny.Cinny
+          - app.fluxer.Fluxer
           - org.gajim.Gajim
           - info.mumble.Mumble
           - im.riot.Riot
@@ -198,9 +181,6 @@ rows:
   - section:
       title:
         en: Media
-      subtitle:
-        string:
-          en: Sometimes you don't want to experience your *legally acquired* movie in a web browser.
       appids:
         list:
           - org.videolan.VLC
@@ -235,9 +215,6 @@ rows:
   - section:
       title:
         en: ArtCraft Suite
-      subtitle:
-        string:
-          en: "It's all vibecoded but it looks like the Adobe Creative Suite so that's all that should matter right?"
       enable-bulk-install: true
       appids:
         list:
@@ -262,14 +239,12 @@ rows:
   - section:
       title:
         en: Miscellaneous
-      subtitle:
-        string:
-          en: I *actually* don't know what to put here.
       appids:
         list:
           - it.mijorus.gearlever
           - io.github.giantpinkrobots.bootqt
           - io.github.ilya_zlobintsev.LACT
+          - de.berny23.virtual_surround_manager
           - io.github.pwr_solaar.solaar
           - io.github.linx_systems.ClamUI
           - com.github.wwmm.easyeffects
@@ -289,6 +264,12 @@ rows:
           - org.bleachbit.BleachBit
           - com.github.jkotra.eovpn
           - org.gnome.design.IconLibrary
+          - com.nonpolynomial.intiface_central
+          - org.kde.isoimagewriter
+          - io.gitlab.adhami3310.Footage
+          - io.github.tntwise.REAL-Video-Enhancer
+          - io.github.sitraorg.sitra
+          - io.github.shonubot.Spruce
 
 #  - banner:
 #    image:
