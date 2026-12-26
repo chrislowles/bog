@@ -21,18 +21,22 @@ show-desktop-widgets=false
 [org.gnome.shell.extensions.quick-sound-switcher]
 show-profiles=false
 
+[org.gnome.shell.extensions.dash-to-panel]
+animate-appicon-hover-animation-extent={'RIPPLE': 4, 'PLANK': 4, 'SIMPLE': 1}
+appicon-margin=4
+appicon-padding=4
+dot-position='BOTTOM'
+extension-version=74
+hotkeys-overlay-combo='TEMPORARILY'
+panel-anchors='{"unknown-unknown":"MIDDLE"}'
+panel-element-positions='{"unknown-unknown":[{"element":"showAppsButton","visible":true,"position":"stackedTL"},{"element":"activitiesButton","visible":false,"position":"stackedTL"},{"element":"leftBox","visible":true,"position":"stackedTL"},{"element":"taskbar","visible":true,"position":"stackedTL"},{"element":"centerBox","visible":true,"position":"stackedBR"},{"element":"dateMenu","visible":true,"position":"centerMonitor"},{"element":"rightBox","visible":true,"position":"stackedBR"},{"element":"systemMenu","visible":true,"position":"stackedBR"},{"element":"desktopButton","visible":true,"position":"stackedBR"}]}'
+panel-lengths='{}'
+panel-positions='{"unknown-unknown":"TOP"}'
+panel-sizes='{"unknown-unknown":32}'
+prefs-opened=false
+window-preview-title-position='TOP'
+
 [org.gnome.shell.extensions.rss-feed]
-click-action-middle='none'
-click-action-right='none'
-display-mode='notifications-only'
-enable-notifications-locked=true
-group-notifications-by-source=true
-hover-action-1='older'
-hover-action-2='copy'
-hover-action-3='open'
-items-retained=50
-mark-initial-as-new=true
-notification-limit=4
-rss-feeds-list=['https://www.abc.net.au/news/feed/51120/rss.xml', 'https://www.abc.net.au/news/feed/10719986/rss.xml', 'https://www.abc.net.au/news/feed/104217382/rss.xml']
-rss-feeds-settings='{"https://www.abc.net.au/news/feed/51120/rss.xml":{"t":"Just In","n":false},"https://www.abc.net.au/news/feed/10719986/rss.xml":{"t":"Top Stories"},"https://www.abc.net.au/news/feed/104217382/rss.xml":{"t":"World"}}'
+rss-feeds-list=['https://www.abc.net.au/news/feed/10719986/rss.xml']
+rss-feeds-settings='{"https://www.abc.net.au/news/feed/10719986/rss.xml":{"t":"Top Stories"}}'
 update-interval=5
