@@ -149,11 +149,10 @@ modules:
 
         # System Management
         - flatpak                           # Distro-agnostic app format
-        - flatseal                          # Flatpak app permission management
         - distrobox                         # Container-based system management
-        - host-spawn                        # distrobox-host-exec dep
-        - steam                             # Primary gaming platform
-        - system-reinstall-bootc            # Effective system reset via bootc
+        - host-spawn                        # distrobox-host-exec dependency
+        - steam                             # Primary/preferred gaming platform
+        - system-reinstall-bootc            # Effective system reset via bootc (bogreset)
 
         # Expected Steam utilities
         - gamescope                         # Compositor for game-mode/session use
